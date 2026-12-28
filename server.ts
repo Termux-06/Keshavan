@@ -129,10 +129,6 @@ app.get('/api/github', async (_req: Request, res: Response) => {
     Accept: 'application/vnd.github+json',
     'User-Agent': 'keshavan-portfolio',
   };
-  const ghToken = process.env.GITHUB_TOKEN?.trim();
-  if (ghToken) {
-    headers.Authorization = `Bearer ${ghToken}`;
-  }
 
   const username = PROFILE.githubUsername;
   try {
@@ -313,26 +309,8 @@ const contactSchema = z.object({
   website: z.string().max(200).optional(), // honeypot
 });
 
-function isSafeWebhookUrl(rawUrl: string): boolean {
-  try {
-    const u = new URL(rawUrl);
-    if (u.protocol !== 'https:' && u.protocol !== 'http:') return false;
-    const host = u.hostname.toLowerCase();
-    if (
-      host === 'localhost' ||
-      host === '127.0.0.1' ||
-      host === '::1' ||
-      host === '169.254.169.254' ||
-      host.startsWith('10.') ||
-      host.startsWith('192.168.') ||
-      /^172\.(1[6-9]|2\d|3[0-1])\./.test(host)
-    ) {
-      return false;
-    }
-    return true;
-  } catch {
-    return false;
-  }
+function sanitizeContactInput(raw: string): string {
+  return raw.trim();
 }
 
 app.post('/api/contact', async (req: Request, res: Response) => {
@@ -351,49 +329,17 @@ app.post('/api/contact', async (req: Request, res: Response) => {
     });
   }
 
-  // Honeypot triggered: pretend nothing happened without forwarding/saving spam
+  // Honeypot triggered: pretend nothing happened without saving spam
   if (parsed.data.website && parsed.data.website.trim().length > 0) {
     return res.status(400).json({ error: 'Submission could not be processed.' });
   }
 
-  const { name, email, subject, message } = parsed.data;
-  const webhookUrl = process.env.CONTACT_WEBHOOK_URL?.trim();
+  const name = sanitizeContactInput(parsed.data.name);
+  const email = sanitizeContactInput(parsed.data.email);
+  const subject = sanitizeContactInput(parsed.data.subject);
+  const message = sanitizeContactInput(parsed.data.message);
 
-  if (webhookUrl && isSafeWebhookUrl(webhookUrl)) {
-    try {
-      const hookRes = await fetch(webhookUrl, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          name,
-          email,
-          subject,
-          message,
-          submittedAt: new Date().toISOString(),
-          source: 'keshavan-portfolio',
-        }),
-        signal: AbortSignal.timeout(8000),
-      });
-
-      if (!hookRes.ok) {
-        return res.status(502).json({
-          error: `Message relay returned an error (${hookRes.status}). Please email ${PROFILE.email} directly.`,
-        });
-      }
-
-      return res.json({
-        delivered: true,
-        deliveryMode: 'webhook',
-        message: 'Your message has been delivered. Keshavan will respond by email.',
-      });
-    } catch {
-      return res.status(502).json({
-        error: `Could not reach the message relay right now. Please email ${PROFILE.email} directly.`,
-      });
-    }
-  }
-
-  // Save honestly to local server inbox directory (never claim an email was sent when no relay is configured)
+  // Save a copy to local server inbox directory while the client opens WhatsApp directly
   try {
     const inboxDir = path.resolve(__dirname, 'data');
     if (!fs.existsSync(inboxDir)) {

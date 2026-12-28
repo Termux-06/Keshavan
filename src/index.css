@@ -1,0 +1,169 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  :root {
+    --bg-canvas: #F8F9FC;
+    --bg-surface: #FFFFFF;
+    --bg-subtle: #F1F3FA;
+    --text-primary: #171923;
+    --text-secondary: #5B6478;
+    --accent-blue: #5577FF;
+    --accent-purple: #9B72F2;
+    --soft-lavender: #EAE6FF;
+    --border-hairline: rgba(23, 25, 35, 0.08);
+    --glass-bg: rgba(255, 255, 255, 0.72);
+    --glass-strong: rgba(255, 255, 255, 0.88);
+    --glass-border: rgba(255, 255, 255, 0.75);
+  }
+
+  .dark {
+    --bg-canvas: #0B0D14;
+    --bg-surface: #121622;
+    --bg-subtle: #181D2C;
+    --text-primary: #EEF0F6;
+    --text-secondary: #9BA4BA;
+    --accent-blue: #6F8CFF;
+    --accent-purple: #AE8BFA;
+    --soft-lavender: rgba(155, 114, 242, 0.16);
+    --border-hairline: rgba(238, 240, 246, 0.1);
+    --glass-bg: rgba(18, 22, 34, 0.74);
+    --glass-strong: rgba(18, 22, 34, 0.9);
+    --glass-border: rgba(255, 255, 255, 0.09);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+  }
+
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    overflow-x: clip;
+    transition: background-color 280ms cubic-bezier(0.16, 1, 0.3, 1),
+      color 280ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .dark p,
+  .dark li,
+  .dark span {
+    letter-spacing: 0.005em;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent-blue);
+    outline-offset: 2px;
+  }
+}
+
+/* Custom utility surfaces */
+.glass-panel {
+  background: var(--glass-bg);
+  border: 1px solid var(--border-hairline);
+  box-shadow: 0 18px 45px -24px rgba(23, 25, 35, 0.14);
+}
+
+.dark .glass-panel {
+  box-shadow: 0 22px 50px -24px rgba(0, 0, 0, 0.55);
+}
+
+.glass-frosted {
+  background: var(--glass-bg);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  border: 1px solid var(--border-hairline);
+  box-shadow: 0 18px 45px -24px rgba(23, 25, 35, 0.14);
+}
+
+.dark .glass-frosted {
+  box-shadow: 0 22px 50px -24px rgba(0, 0, 0, 0.55);
+}
+
+.ambient-mesh {
+  background:
+    radial-gradient(640px circle at 14% 12%, rgba(85, 119, 255, 0.12), transparent 58%),
+    radial-gradient(560px circle at 86% 18%, rgba(155, 114, 242, 0.14), transparent 58%),
+    radial-gradient(620px circle at 60% 84%, rgba(234, 230, 255, 0.55), transparent 62%);
+}
+
+.dark .ambient-mesh {
+  background:
+    radial-gradient(640px circle at 14% 12%, rgba(85, 119, 255, 0.16), transparent 58%),
+    radial-gradient(560px circle at 86% 18%, rgba(155, 114, 242, 0.15), transparent 58%),
+    radial-gradient(620px circle at 60% 84%, rgba(24, 30, 52, 0.65), transparent 62%);
+}
+
+/* Marquee ribbon */
+@keyframes marquee-slide {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee {
+  animation: marquee-slide 34s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-marquee {
+    animation: none;
+  }
+}
+
+/* Subtle custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(105, 115, 134, 0.28);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(85, 119, 255, 0.5);
+}
+
+/* Print-friendly resume modal */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #resume-print-sheet,
+  #resume-print-sheet * {
+    visibility: visible;
+  }
+  #resume-print-sheet {
+    position: absolute;
+    inset: 0;
+    background: white !important;
+    color: #171923 !important;
+    box-shadow: none !important;
+    border: none !important;
+  }
+}

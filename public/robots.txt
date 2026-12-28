@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kesh-2006-vnr.github.io/sitemap.xml

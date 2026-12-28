@@ -1,0 +1,109 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >> endobj
+4 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj
+6 0 obj << /Length 4521 >> stream
+BT
+/F2 22 Tf 0.09 0.1 0.14 rg 50 748 Td (KESHAVAN S) Tj
+ET BT
+/F2 10.5 Tf 0.33 0.47 1.0 rg 50 728 Td (Full-Stack Developer | AI & Robotics Enthusiast | Creative Technologist) Tj
+ET BT
+/F1 9.5 Tf 0.38 0.42 0.5 rg 50 713 Td (Dindigul, Tamil Nadu, India  |  keshavans074@gmail.com) Tj
+ET BT
+/F1 9.5 Tf 0.38 0.42 0.5 rg 50 700 Td (GitHub: github.com/Kesh-2006-VNR  |  LinkedIn: linkedin.com/in/keshavan-s-7044b62ba) Tj
+ET BT
+ET 0.33 0.47 1.0 RG 0.8 w 50 689 m 562 689 l S BT
+/F2 10 Tf 0.09 0.1 0.14 rg 50 676 Td (EDUCATION) Tj
+ET BT
+/F2 9.5 Tf 0.12 0.14 0.18 rg 50 662 Td (B.E. Electrical and Electronics Engineering \\(2023 - 2027\\)) Tj
+ET BT
+/F1 9.2 Tf 0.25 0.28 0.35 rg 50 649.5 Td (PSNA College of Engineering and Technology, Dindigul) Tj
+ET BT
+ET 0.33 0.47 1.0 RG 0.8 w 50 639.0 m 562 639.0 l S BT
+/F2 10 Tf 0.09 0.1 0.14 rg 50 626.0 Td (INTERNSHIP) Tj
+ET BT
+/F2 9.5 Tf 0.12 0.14 0.18 rg 50 612.0 Td (CODTECH IT SOLUTIONS - Java Programming Internship) Tj
+ET BT
+/F1 9.2 Tf 0.25 0.28 0.35 rg 50 599.5 Td (July 5, 2025 - August 5, 2025) Tj
+ET BT
+ET 0.33 0.47 1.0 RG 0.8 w 50 589.0 m 562 589.0 l S BT
+/F2 10 Tf 0.09 0.1 0.14 rg 50 576.0 Td (CERTIFICATIONS) Tj
+ET BT
+/F1 9.2 Tf 0.25 0.28 0.35 rg 50 562.0 Td (- Python Certification - Infosys Springboard) Tj
+ET BT
+/F1 9.2 Tf 0.25 0.28 0.35 rg 50 549.5 Td (- Java Programming Course Completion) Tj
+ET BT
+ET 0.33 0.47 1.0 RG 0.8 w 50 539.0 m 562 539.0 l S BT
+/F2 10 Tf 0.09 0.1 0.14 rg 50 526.0 Td (TECHNICAL SKILLS & TECHNOLOGIES) Tj
+ET BT
+/F1 9.2 Tf 0.25 0.28 0.35 rg 50 512.0 Td (Programming: Python, Java, JavaScript) Tj
+ET BT
+/F1 9.2 Tf 0.25 0.28 0.35 rg 50 499.5 Td (Frontend: HTML, CSS, React  |  Backend: Spring Boot, REST APIs  |  Database: MySQL) Tj
+ET BT
+/F1 9.2 Tf 0.25 0.28 0.35 rg 50 487.0 Td (Mobile: Flutter, Android Development) Tj
+ET BT
+/F1 9.2 Tf 0.25 0.28 0.35 rg 50 474.5 Td (AI & Vision: AI/ML fundamentals, MediaPipe, Human Pose Detection) Tj
+ET BT
+/F1 9.2 Tf 0.25 0.28 0.35 rg 50 462.0 Td (Robotics & IoT: Arduino, ESP32, Sensors, Webots) Tj
+ET BT
+/F1 9.2 Tf 0.25 0.28 0.35 rg 50 449.5 Td (Tools: Git, GitHub, VS Code, IntelliJ IDEA, n8n) Tj
+ET BT
+ET 0.33 0.47 1.0 RG 0.8 w 50 439.0 m 562 439.0 l S BT
+/F2 10 Tf 0.09 0.1 0.14 rg 50 426.0 Td (SELECTED PROJECTS) Tj
+ET BT
+/F2 9.5 Tf 0.12 0.14 0.18 rg 50 412.0 Td (KinestheticBot \\(Prototype / Development\\)) Tj
+ET BT
+/F1 9.2 Tf 0.25 0.28 0.35 rg 50 399.5 Td (Human-interactive robotics simulation using MediaPipe pose tracking, OpenCV, and Webots NAO.) Tj
+ET BT
+/F2 9.5 Tf 0.12 0.14 0.18 rg 50 387.0 Td (Rishi AI \\(Development / Concept\\)) Tj
+ET BT
+/F1 9.2 Tf 0.25 0.28 0.35 rg 50 374.5 Td (Conversational AI voice assistant concept supporting Tamil, English, and Thanglish.) Tj
+ET BT
+/F2 9.5 Tf 0.12 0.14 0.18 rg 50 362.0 Td (Aqua Medics \\(Prototype / Academic Project\\)) Tj
+ET BT
+/F1 9.2 Tf 0.25 0.28 0.35 rg 50 349.5 Td (Smart community water-quality monitoring and early warning concept for water-borne diseases.) Tj
+ET BT
+/F2 9.5 Tf 0.12 0.14 0.18 rg 50 337.0 Td (CMIS \\(Development\\)) Tj
+ET BT
+/F1 9.2 Tf 0.25 0.28 0.35 rg 50 324.5 Td (Full-stack management system built with React, Spring Boot, Java, and MySQL.) Tj
+ET BT
+/F2 9.5 Tf 0.12 0.14 0.18 rg 50 312.0 Td (Self-Driving Electric Vehicle \\(Academic Project\\)) Tj
+ET BT
+/F1 9.2 Tf 0.25 0.28 0.35 rg 50 299.5 Td (Autonomous navigation and gyroscopic self-balancing mobility concept using Arduino and sensors.) Tj
+ET BT
+/F2 9.5 Tf 0.12 0.14 0.18 rg 50 287.0 Td (Hashtag Creators \\(Frontend Project\\)) Tj
+ET BT
+/F1 9.2 Tf 0.25 0.28 0.35 rg 50 274.5 Td (Creative digital services showcase \\(github.com/Kesh-2006-VNR/creators-react\\).) Tj
+ET BT
+/F2 9.5 Tf 0.12 0.14 0.18 rg 50 262.0 Td (Secure Quiz Portal \\(Existing Portfolio Project\\)) Tj
+ET BT
+/F1 9.2 Tf 0.25 0.28 0.35 rg 50 249.5 Td (Web-based examination platform focused on authenticated quiz access and fair assessment.) Tj
+ET BT
+ET 0.33 0.47 1.0 RG 0.8 w 50 239.0 m 562 239.0 l S BT
+/F2 10 Tf 0.09 0.1 0.14 rg 50 226.0 Td (WORKSHOPS & ACTIVITIES) Tj
+ET BT
+/F1 9.2 Tf 0.25 0.28 0.35 rg 50 212.0 Td (- Workshop attended at Thiagarajar College of Engineering) Tj
+ET BT
+/F1 9.2 Tf 0.25 0.28 0.35 rg 50 199.5 Td (- National Level Hackathon participant - K. Ramakrishnan College of Engineering, Tiruchirappalli) Tj
+ET BT
+/F1 9.2 Tf 0.25 0.28 0.35 rg 50 187.0 Td (- IEEE 7-Hour Hackathon participant - Dept. of EEE & IEEE Student Branch, PSNACET) Tj
+ET BT
+/F1 9.2 Tf 0.25 0.28 0.35 rg 50 174.5 Td (- Paper Vista presentation - Power Gale 2K25, Dept. of EEE, PSNACET) Tj
+ET BT
+ET
+endstream endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer << /Size 7 /Root 1 0 R >>
+startxref
+4969
+%%EOF

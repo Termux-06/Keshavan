@@ -1,4 +1,11 @@
 import { PROFILE } from './verifiedKnowledge';
+import heroProfileImg from '../assets/images/keshavan_profile_cutout.png';
+import projKinestheticBotImg from '../assets/images/proj_kinesthetic_bot_1798482786286.jpg';
+import projRishiAiImg from '../assets/images/proj_rishi_ai_1798482788189.jpg';
+import projAquaMedicsImg from '../assets/images/proj_aqua_medics_1798482786652.jpg';
+import projCmisImg from '../assets/images/proj_cmis_1798482788792.jpg';
+import projProjectShareImg from '../assets/images/proj_projectshare_1798482788000.jpg';
+import projEvVehicleImg from '../assets/images/proj_ev_vehicle_1798482789588.jpg';
 
 export { PROFILE };
 
@@ -110,7 +117,7 @@ export interface CertificationItem {
   credentialUrl?: string;
 }
 
-export const HERO_PROFILE_IMAGE = '/src/assets/images/keshavan_profile_cutout.png';
+export const HERO_PROFILE_IMAGE = heroProfileImg;
 
 export const RESUME_DOWNLOAD_URL = './Keshavan_S_Resume.pdf';
 
@@ -323,7 +330,7 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
       'A human-interactive robotics simulation project exploring natural human-robot interaction using pose detection, motion tracking, and AI-driven control.',
     status: 'Prototype / Development',
     isFlagship: true,
-    imageUrl: '/src/assets/images/proj_kinesthetic_bot_1798482786286.jpg',
+    imageUrl: projKinestheticBotImg,
     technologies: ['Python', 'MediaPipe', 'OpenCV', 'Webots', 'Computer Vision'],
     implementedFeatures: [
       'Human pose landmark tracking prototype using MediaPipe and OpenCV.',
@@ -382,7 +389,7 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
       'An AI-powered voice assistant concept designed to provide natural voice-based interactions and intelligent call-assistant functionality across Tamil, English, and Thanglish.',
     status: 'Development / Concept',
     isFlagship: true,
-    imageUrl: '/src/assets/images/proj_rishi_ai_1798482788189.jpg',
+    imageUrl: projRishiAiImg,
     technologies: ['Python', 'Conversational AI', 'Voice UX', 'Multilingual Design'],
     implementedFeatures: [
       'Concept architecture and conversation flow design for bilingual queries.',
@@ -441,7 +448,7 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
       'A proposed smart monitoring platform designed to help communities and authorities monitor water-quality concerns and identify potential water-borne disease risks.',
     status: 'Prototype / Academic Project',
     isFlagship: true,
-    imageUrl: '/src/assets/images/proj_aqua_medics_1798482786652.jpg',
+    imageUrl: projAquaMedicsImg,
     technologies: ['Python', 'Java', 'Android Studio', 'HTML', 'CSS', 'IoT Sensors', 'CSV Analysis'],
     implementedFeatures: [
       'System architecture for tracking pH, temperature, turbidity, and TDS parameters.',
@@ -499,7 +506,7 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
     shortDescription:
       'A full-stack management system developed as a practical learning project, combining a modern React frontend with Spring Boot REST APIs and MySQL persistence.',
     status: 'Development',
-    imageUrl: '/src/assets/images/proj_cmis_1798482788792.jpg',
+    imageUrl: projCmisImg,
     technologies: ['React', 'Spring Boot', 'Java', 'MySQL', 'REST APIs'],
     implementedFeatures: [
       'Component-based React frontend layout structure.',
@@ -551,7 +558,7 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
     shortDescription:
       'A platform concept designed to connect students and project creators through a structured project-request and sharing system for hardware and software builds.',
     status: 'Prototype / Development',
-    imageUrl: '/src/assets/images/proj_projectshare_1798482788000.jpg',
+    imageUrl: projProjectShareImg,
     technologies: ['React', 'JavaScript', 'HTML', 'CSS'],
     implementedFeatures: [
       'Hardware and software category browsing structure.',
@@ -703,7 +710,7 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
     shortDescription:
       'An academic engineering project exploring an intelligent electric vehicle concept for accessibility, combining autonomous navigation concepts and gyroscopic self-balancing technology.',
     status: 'Academic Project',
-    imageUrl: '/src/assets/images/proj_ev_vehicle_1798482789588.jpg',
+    imageUrl: projEvVehicleImg,
     technologies: ['Arduino', 'Sensors', 'Embedded Systems', 'Gyroscopic Balancing'],
     implementedFeatures: [
       'Working academic layout and control concept for accessibility-focused mobility.',
